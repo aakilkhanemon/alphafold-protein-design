@@ -20,9 +20,9 @@ The workflow integrates:
 ---
 
 ## Directory Layout:
-
 ---
 
+```text
 pseudomonas-regulator-deorphanization/
 ├── README.md
 ├── LICENSE
@@ -74,9 +74,4 @@ pseudomonas-regulator-deorphanization/
 └── tests/
     ├── test_esm2_parser.py
     └── test_trajectory_metrics.py
-Create and activate the environment using `environment.yml` (Mamba is recommended for faster dependency resolution):
-
-```bash
-conda env create -f environment.yml
-conda activate skc17646-deorphan
-pip install -e . --no-build-isolation
+```o-build-isolation
