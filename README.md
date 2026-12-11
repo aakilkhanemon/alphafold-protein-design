@@ -7,7 +7,7 @@
 Reproducible computational workflow and analysis scripts for structural de-orphanization, zero-shot mutational fitness profiling, dual-pocket virtual screening, triplicate all-atom molecular dynamics, free-energy landscape (FEL) projections, and `gmx_MMPBSA` energetic decomposition of *Pseudomonas putida* protein `SAMN05216307_4587` (NCBI Accession: **SKC17646**, 774 amino acids).
 
 <p align="center">
-  <img src="assests/Graphical_Architecture.png" alt="Lead Scoring Pipeline
+  <img src="assests/Graphical_architecture.png" alt="Lead Scoring Pipeline
 " width="850">
 </p>
 
