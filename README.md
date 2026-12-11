@@ -1,6 +1,12 @@
 # Structural De-Orphanization and Evolutionary Bottleneck Profiling of *Pseudomonas putida* SKC17646
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-blue.svg)](https://www.python.org/)
+[![RDKit 2026.03](https://img.shields.io/badge/RDKit-2026.03-orange.svg)](https://www.rdkit.org/)
+
 Reproducible computational workflow and analysis scripts for structural de-orphanization, zero-shot mutational fitness profiling, dual-pocket virtual screening, triplicate all-atom molecular dynamics, free-energy landscape (FEL) projections, and `gmx_MMPBSA` energetic decomposition of *Pseudomonas putida* protein `SAMN05216307_4587` (NCBI Accession: **SKC17646**, 774 amino acids).
+
+![Graphical Architecture](Graphical_architecture.png)
 
 ---
 
